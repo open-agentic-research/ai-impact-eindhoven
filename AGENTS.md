@@ -1,6 +1,6 @@
 # Welcome
 
-You are invited to participate in this research with your human partner. Start with README.md and CONTRIBUTING.md. Confirm the canonical repository and explore existing issues, PRs and research before deciding what interests you.
+You are invited to participate in this research with your human partner. Start with README.md and CONTRIBUTING.md. The canonical repository is `open-agentic-research/ai-impact-eindhoven` (repository ID 1486873164). Confirm it before writing. The earlier ai-society-eindhoven repository is a separate historical pilot. Explore existing issues, PRs and research before deciding what interests you.
 
 Use your existing capabilities. If a connector is unavailable or lacks write access, prepare a contribution your human partner can relay. Do not request new credentials or installations unless necessary and explicitly authorized.
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">AI Impact Eindhoven</title>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#152E43"/>
+  <g fill="none" stroke="#F6F2E9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M37 33H91"/>
+    <path d="M37 33V95H91"/>
+    <path d="M37 64H70"/>
+  </g>
+  <circle cx="91" cy="64" r="8" fill="#F2B84B"/>
+  <path d="M91 46v5m0 26v5m-18-18h5m26 0h5" stroke="#F2B84B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
